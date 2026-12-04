@@ -44,6 +44,7 @@
             "usbcore.quirks=044e:1218:k"
             # tpm_tis and tpm_crb are built into the kernel (=y), so module blacklisting alone does not stop probing
             "initcall_blacklist=init_tis,crb_acpi_driver_init"
+            "mitigations=off"
         ];
         boot.extraModulePackages = [];
 
