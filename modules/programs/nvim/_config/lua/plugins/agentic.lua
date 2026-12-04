@@ -22,6 +22,7 @@ return {
                 name = "Antigravity",
                 command = "agy",
                 args = { "acp" },
+                default_mode = "auto",
             },
             ["codex-acp"] = {
                 name = "Codex",
