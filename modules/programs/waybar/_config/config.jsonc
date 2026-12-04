@@ -41,14 +41,14 @@
   },
 
   "cpu": {
-    "interval": 2,
+    "interval": 5,
     "justify": "center",
     "format": "\n{usage}%",
     "tooltip": false,
   },
 
   "memory": {
-    "interval": 2,
+    "interval": 5,
     "justify": "center",
     "format": "\n{percentage}%",
     "tooltip": false,
@@ -61,7 +61,7 @@
       "warning": 30,
       "critical": 15,
     },
-    "interval": 2,
+    "interval": 10,
     "tooltip": false,
     "format": "{icon}\n{capacity}%",
     "format-charging": "\n{capacity}%",
