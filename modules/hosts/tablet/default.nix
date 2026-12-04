@@ -23,6 +23,9 @@
 
             # Keep hardware.sane and avahi enabled for the Brother ADS-2700W scanner without CUPS
             services.printing.enable = lib.mkForce false;
+
+            # Cap battery boost at 2.2 GHz to avoid high-voltage turbo power spikes
+            services.auto-cpufreq.settings.battery.scaling_max_freq = 2200000;
         };
     };
 
