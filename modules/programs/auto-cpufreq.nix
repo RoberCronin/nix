@@ -4,12 +4,14 @@
         services.auto-cpufreq.settings = {
             battery = {
                 governor = "powersave";
-                turbo = "auto";
+                energy_performance_preference = "balance_power";
+                turbo = "always";
             };
 
             charger = {
-                governor = "schedutil";
-                turbo = "auto";
+                governor = "powersave";
+                energy_performance_preference = "balance_performance";
+                turbo = "always";
             };
         };
     };

@@ -29,6 +29,8 @@
             gpuOffset = -70;
         };
 
+        services.thermald.enable = true;
+
         imports = [
             (modulesPath + "/installer/scan/not-detected.nix")
         ];
