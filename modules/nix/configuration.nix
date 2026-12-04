@@ -4,14 +4,15 @@
         nixpkgs.config.permittedInsecurePackages = [];
         nix.settings.experimental-features = ["nix-command" "flakes"];
         nix.settings.trusted-users = ["root" "robert"];
+        nix.settings.auto-optimise-store = true;
         nix.nixPath = ["nixpkgs=${inputs.nixpkgs}"];
 
         environment.systemPackages = with pkgs; [
             home-manager
         ];
 
-        # nix.gc.automatic = true;
-        # nix.gc.options = "--delete-older-than 30d";
+        nix.gc.automatic = true;
+        nix.gc.options = "--delete-older-than 14d";
 
         # links /libexec from derivations to /run/current-system/sw
         environment.pathsToLink = ["/libexec"];

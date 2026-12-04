@@ -47,6 +47,7 @@
         fileSystems."/" = {
             device = "/dev/disk/by-uuid/11d6df86-a7c8-4ed7-b99e-39be2f289830";
             fsType = "ext4";
+            options = ["noatime"];
         };
 
         fileSystems."/boot" = {
