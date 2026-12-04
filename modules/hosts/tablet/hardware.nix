@@ -48,6 +48,10 @@
             "mitigations=off"
         ];
         boot.extraModulePackages = [];
+        boot.extraModprobeConfig = ''
+            options iwlwifi power_save=1
+            options iwlmvm power_scheme=2
+        '';
 
         fileSystems."/" = {
             device = "/dev/disk/by-uuid/11d6df86-a7c8-4ed7-b99e-39be2f289830";
@@ -76,6 +80,7 @@
         # still possible to use this option, but it's recommended to use it in conjunction
         # with explicit per-interface declarations with `networking.interfaces.<interface>.useDHCP`.
         networking.useDHCP = lib.mkDefault true;
+        networking.networkmanager.wifi.powersave = true;
         # networking.interfaces.wlp109s0.useDHCP = lib.mkDefault true;
 
         nixpkgs.hostPlatform = lib.mkDefault "x86_64-linux";
