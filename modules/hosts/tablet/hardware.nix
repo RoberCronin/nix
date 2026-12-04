@@ -53,6 +53,7 @@
         boot.extraModprobeConfig = ''
             options iwlwifi power_save=1
             options iwlmvm power_scheme=2
+            options i915 enable_fbc=1 enable_psr=1
         '';
 
         fileSystems."/" = {
@@ -75,7 +76,11 @@
             enable = true;
             memoryPercent = 50;
         };
-        boot.kernel.sysctl."vm.swappiness" = 100;
+        boot.kernel.sysctl = {
+            "vm.swappiness" = 100;
+            "kernel.nmi_watchdog" = 0;
+            "vm.dirty_writeback_centisecs" = 1500;
+        };
 
         # Enables DHCP on each ethernet and wireless interface. In case of scripted networking
         # (the default) this is the recommended approach. When using systemd-networkd it's
