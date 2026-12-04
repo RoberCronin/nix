@@ -7,7 +7,8 @@
         # disable tpm
         systemd.tpm2.enable = false;
         boot.initrd.systemd.tpm2.enable = false;
-        boot.blacklistedKernelModules = ["tpm" "tpm_tis" "tpm_crb" "tpm_tis_spi" "tpm_tis_i2c"];
+        # include int3406_thermal so thermald/DPTF cannot override display brightness
+        boot.blacklistedKernelModules = ["tpm" "tpm_tis" "tpm_crb" "tpm_tis_spi" "tpm_tis_i2c" "int3406_thermal"];
 
         # udev rules to stop side buttons from waking laptop
         services.udev.extraRules = ''
