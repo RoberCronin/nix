@@ -3,7 +3,7 @@
     inputs,
     ...
 }: {
-    flake.modules.nixos.tablet = {
+    flake.modules.nixos.tablet = {lib, ...}: {
         imports = [
             self.modules.nixos.base
             self.modules.nixos.desktopBase
@@ -17,8 +17,13 @@
             self.modules.nixos.robert
         ];
 
-        config.host = "tablet";
-        config.mainUser = "robert";
+        config = {
+            host = "tablet";
+            mainUser = "robert";
+
+            # Keep hardware.sane and avahi enabled for the Brother ADS-2700W scanner without CUPS
+            services.printing.enable = lib.mkForce false;
+        };
     };
 
     flake.nixosConfigurations.tablet = inputs.nixpkgs.lib.nixosSystem {
