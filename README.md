@@ -1,33 +1,32 @@
-# NixOS and Home-Manager configuration
+# NixOS and Home Manager configuration
 
-These are my configurations for my machines. They aren't meant to be used by others, but they might be useful as a reference.
-I organize my config with the dendritic pattern, i.e. everything lives under a shared base, and each host picks which modules it needs (see `./modules/hosts/<host>/default.nix` for examples).
+Personal NixOS (`nixos-26.05`) and Home Manager configuration using `flake-parts`, `import-tree`, and the dendritic pattern (`./modules/hosts/<host>/default.nix`).
 
-This project contains configurations for the following hosts:
+## Hosts
 
-* desktop
-* laptop
-* bigLaptop
-* tablet
-* server
-
+- `desktop`
+- `laptop`
+- `tablet`
+- `server`
 
 ## Usage
 
-To rebuild the system:
+Rebuild NixOS:
 
-```
-sudo nixos-rebuild switch --flake .#desktop
-```
-
-To rebuild home:
-
-```
-home-manager switch -b backup --flake .#desktop
+```bash
+sudo nixos-rebuild switch --flake .#<host>
 ```
 
-Replace `desktop` with the desired host.
+Rebuild Home Manager:
+
+```bash
+home-manager switch -b backup --flake .#<host>
+```
+
+## Docs
+
+- [UOregon eduroam setup](docs/nixos-uoregon-eduroam-setup.md)
 
 ## TODO
-* Add a `default` host that will work on new machines. Currently when I get a new machine I need to write a config for it without having my environment set up. So this would speed up the initial setup.
 
+- Add a `default` host for quick setup on new machines.
