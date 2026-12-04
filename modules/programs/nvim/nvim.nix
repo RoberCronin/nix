@@ -10,6 +10,8 @@
             wl-clipboard
             opencode # ACP provider for Agentic.nvim
             unstable.antigravity-cli
+            unstable.codex
+            unstable.codex-acp # ACP provider for Agentic.nvim
             tree-sitter
             luaPackages.tree-sitter-cli
 

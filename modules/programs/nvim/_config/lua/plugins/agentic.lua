@@ -23,6 +23,17 @@ return {
                 command = "agy",
                 args = { "acp" },
             },
+            ["codex-acp"] = {
+                name = "Codex",
+                command = "codex-acp",
+                env = {
+                    CODEX_API_KEY = vim.env.CODEX_API_KEY,
+                    OPENAI_API_KEY = vim.env.OPENAI_API_KEY,
+                    DEFAULT_AUTH_REQUEST = (vim.env.CODEX_API_KEY or vim.env.OPENAI_API_KEY)
+                            and '{"methodId":"api-key"}'
+                        or '{"methodId":"chat-gpt"}',
+                },
+            },
         },
 
         windows = {
