@@ -53,7 +53,7 @@
         boot.extraModprobeConfig = ''
             options iwlwifi power_save=1
             options iwlmvm power_scheme=2
-            options i915 enable_fbc=1 enable_psr=1
+            options i915 enable_fbc=1
         '';
 
         fileSystems."/" = {
