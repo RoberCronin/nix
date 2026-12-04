@@ -12,8 +12,8 @@ return {
         vim.o.foldenable = true
 
         -- Using ufo provider need remap `zR` and `zM`. If Neovim is 0.6.1, remap yourself
-        vim.keymap.set("n", "zR", ufo.openAllFolds)
-        vim.keymap.set("n", "zM", ufo.closeAllFolds)
+        vim.keymap.set("n", "zR", ufo.openAllFolds, { desc = "Open all folds" })
+        vim.keymap.set("n", "zM", ufo.closeAllFolds, { desc = "Close all folds" })
 
         require("ufo").setup({
             provider_selector = function(bufnr, filetype, buftype)

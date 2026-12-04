@@ -74,14 +74,14 @@ return {
         })
         vim.lsp.enable("elixirls")
 
-        vim.keymap.set("n", "<leader>ca", vim.lsp.buf.code_action)
-        vim.keymap.set("n", "<leader>ci", vim.lsp.buf.implementation)
-        vim.keymap.set("n", "<leader>rn", vim.lsp.buf.rename)
-        vim.keymap.set("n", "<leader>cr", vim.lsp.buf.references)
-        vim.keymap.set("n", "<leader>cd", vim.lsp.buf.type_definition)
-        vim.keymap.set("n", "<leader>cs", vim.lsp.buf.document_symbol)
+        vim.keymap.set("n", "<leader>ca", vim.lsp.buf.code_action, { desc = "LSP code action" })
+        vim.keymap.set("n", "<leader>ci", vim.lsp.buf.implementation, { desc = "LSP implementation" })
+        vim.keymap.set("n", "<leader>rn", vim.lsp.buf.rename, { desc = "LSP rename" })
+        vim.keymap.set("n", "<leader>cr", vim.lsp.buf.references, { desc = "LSP references" })
+        vim.keymap.set("n", "<leader>cd", vim.lsp.buf.type_definition, { desc = "LSP type definition" })
+        vim.keymap.set("n", "<leader>cs", vim.lsp.buf.document_symbol, { desc = "LSP document symbols" })
 
-        vim.keymap.set("n", "<leader>sh", ":LspClangdSwitchSourceHeader<CR>")
+        vim.keymap.set("n", "<leader>sh", ":LspClangdSwitchSourceHeader<CR>", { desc = "Switch source/header" })
 
         vim.diagnostic.config({ virtual_text = false })
     end,

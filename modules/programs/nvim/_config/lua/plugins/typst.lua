@@ -9,6 +9,7 @@ return {
         {
             "<leader>tp",
             "<cmd>TypstPreviewToggle<cr>",
+            desc = "Toggle Typst preview",
         },
     },
 }

@@ -11,6 +11,7 @@ return {
             function()
                 Snacks.explorer()
             end,
+            desc = "Toggle file explorer",
         },
     },
 
