@@ -1,5 +1,6 @@
 return {
     "akinsho/toggleterm.nvim",
+    enabled = false,
     cond = function()
         return not vim.g.vscode
     end,
