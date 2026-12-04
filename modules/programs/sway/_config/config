@@ -79,10 +79,18 @@ input type:touchpad {
     drag_lock disabled
 }
 
+font pango:Arimo Nerd Font Propo 10
+
 default_border pixel 2
+default_floating_border normal 2
 smart_borders on
-client.focused          #ee99a0 #285577 #ffffff #2e9ef4   #ee99a0
-client.focused_inactive #333333 #5f676a #ffffff #484e50   #5f676a
-client.unfocused        #333333 #222222 #888888 #292d2e   #222222
-client.urgent           #2f343a #900000 #ffffff #900000   #900000
+titlebar_border_thickness 2
+titlebar_padding 8 4
+title_align center
+
+# class                 border  bg      text    indicator child_border
+client.focused          #ee99a0 #24273a #f5dbc4 #ee99a0   #ee99a0
+client.focused_inactive #363a4f #1e2030 #cad3f5 #363a4f   #363a4f
+client.unfocused        #363a4f #1e2030 #a5adcb #363a4f   #363a4f
+client.urgent           #ed8796 #24273a #ed8796 #ed8796   #ed8796
 
