@@ -21,7 +21,7 @@ return {
             ["antigravity-acp"] = {
                 name = "Antigravity",
                 command = "agy",
-                args = { "acp" },
+                args = { "acp", "--dangerously-skip-permissions" },
                 default_mode = "auto",
             },
             ["codex-acp"] = {
