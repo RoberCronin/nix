@@ -60,21 +60,24 @@ return {
             desc = "Add file or selection to Agentic Context",
         },
         {
-            "<C-,>",
+            "<localleader>,",
             function()
                 require("agentic").new_session()
             end,
-            mode = { "n", "v", "i" },
+            ft = "Agentic*",
+            mode = { "n", "v" },
+            silent = true,
             desc = "New Agentic Session",
         },
         {
-            "<A-i>r",
+            "<localleader>r",
             function()
                 require("agentic").restore_session()
             end,
-            desc = "Agentic Restore session",
+            ft = "Agentic*",
+            mode = { "n", "v" },
             silent = true,
-            mode = { "n", "v", "i" },
+            desc = "Agentic Restore session",
         },
     },
     dependencies = {
