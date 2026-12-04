@@ -26,28 +26,35 @@
 @define-color ws-hover @color1;
 @define-color ws-urgent @color12;
 
-*{
-	all: unset;
+/* Scope reset to bar widgets only so attached tray popup menus keep GTK theme styling */
+#waybar,
+#waybar > box,
+#waybar > box > box,
+#workspaces,
+#workspaces button,
+#workspaces button *,
+#mode,
+#battery,
+#backlight,
+#pulseaudio,
+#cpu,
+#memory,
+#clock,
+#custom-quick_settings,
+#custom-launcher,
+#tray,
+#tray > widget,
+#tray > widget > image {
+    all: unset;
     color: @foreground;
     font-family: "Arimo Nerd Font Propo";
 }
 
-#tray * {
-    font-size: 16px;
-    color: #fbf1c7; 
-    background: @background;
-}
-
-#tray * :hover {
+#tray > widget:hover {
     background-color: alpha(@accent, 0.1);
 }
 
-#tray * :hover * {
-    color: #fbf1c7; 
-    background-color: alpha(@accent, 0.1);
-} 
-
-window>box{
+#waybar > box {
     font-size: 16px;
     background-color: @background;
     box-shadow: inset -3px 0 @accent;
