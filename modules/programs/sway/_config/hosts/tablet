@@ -20,4 +20,4 @@ bindsym $super+Shift+8 move container to workspace number 8
 bindsym $super+Shift+9 move container to workspace number 9
 bindsym $super+Shift+0 move container to workspace number 10
 
-output eDP-1 scale 1.8
+output eDP-1 scale 2
