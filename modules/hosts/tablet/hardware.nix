@@ -7,6 +7,7 @@
         # disable tpm
         systemd.tpm2.enable = false;
         boot.initrd.systemd.tpm2.enable = false;
+        boot.blacklistedKernelModules = ["tpm" "tpm_tis" "tpm_crb" "tpm_tis_spi" "tpm_tis_i2c"];
 
         # udev rules to stop side buttons from waking laptop
         services.udev.extraRules = ''
@@ -41,6 +42,8 @@
         boot.kernelParams = [
             "usbcore.autosuspend=-1"
             "usbcore.quirks=044e:1218:k"
+            # tpm_tis and tpm_crb are built into the kernel (=y), so module blacklisting alone does not stop probing
+            "initcall_blacklist=init_tis,crb_acpi_driver_init"
         ];
         boot.extraModulePackages = [];
 
