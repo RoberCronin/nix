@@ -89,8 +89,8 @@ titlebar_padding 8 4
 title_align center
 
 # class                 border  bg      text    indicator child_border
-client.focused          #ee99a0 #24273a #f5dbc4 #ee99a0   #ee99a0
-client.focused_inactive #363a4f #1e2030 #cad3f5 #363a4f   #363a4f
-client.unfocused        #363a4f #1e2030 #a5adcb #363a4f   #363a4f
+client.focused          #ee99a0 #24273a #cad3f5 #ee99a0   #ee99a0
+client.focused_inactive #363a4f #1e2030 #a5adcb #363a4f   #363a4f
+client.unfocused        #363a4f #1e2030 #8087a2 #363a4f   #363a4f
 client.urgent           #ed8796 #24273a #ed8796 #ed8796   #ed8796
 
