@@ -60,6 +60,12 @@
             {device = "/dev/disk/by-uuid/0e7f40b8-fcd1-4012-8d82-9efb7471fe16";}
         ];
 
+        zramSwap = {
+            enable = true;
+            memoryPercent = 50;
+        };
+        boot.kernel.sysctl."vm.swappiness" = 100;
+
         # Enables DHCP on each ethernet and wireless interface. In case of scripted networking
         # (the default) this is the recommended approach. When using systemd-networkd it's
         # still possible to use this option, but it's recommended to use it in conjunction
