@@ -7,7 +7,7 @@
             settings = {
                 General = {
                     Name = config.host + "bluetooth";
-                    ControllerMode = "bredr";
+                    ControllerMode = "dual";
                     FastConnectable = "true";
                     Experimental = "true";
                 };
