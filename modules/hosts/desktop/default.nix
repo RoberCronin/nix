@@ -10,6 +10,7 @@
             self.modules.nixos.nvidiaGraphics
             self.modules.nixos.gui
             self.modules.nixos.gaming
+            self.modules.nixos.eac
             self.modules.nixos.openssh
 
             self.modules.nixos.sway

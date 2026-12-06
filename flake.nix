@@ -44,6 +44,11 @@
             flake = true;
             inputs.nixpkgs.follows = "nixpkgs";
         };
+
+        eacnix = {
+            url = "github:samos667/eacnix";
+            inputs.nixpkgs.follows = "nixpkgs";
+        };
     };
 
     outputs = inputs: inputs.flake-parts.lib.mkFlake {inherit inputs;} (inputs.import-tree [./modules]);
