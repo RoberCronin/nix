@@ -10,6 +10,7 @@ output * bg ~/Pictures/wallpapers/evening-sky.png fill
 
 bindsym $super+Return exec alacritty
 bindsym $super+d exec rofi -show drun 
+bindsym $super+z exec thunar-zoxide
 bindsym $super+q kill
 
 floating_modifier $super normal

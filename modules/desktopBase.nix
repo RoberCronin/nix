@@ -30,6 +30,7 @@
             browser
             dunst
             rofi
+            thunar
             vscode
             wofi
             qtTheme
