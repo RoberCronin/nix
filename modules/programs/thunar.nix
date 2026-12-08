@@ -36,5 +36,13 @@
         };
     in {
         home.packages = [thunar-zoxide];
+
+        xfconf = {
+            enable = true;
+            settings.thunar = {
+                "misc-open-new-window-as-tab" = true;
+                "misc-switch-to-new-tab" = true;
+            };
+        };
     };
 }
