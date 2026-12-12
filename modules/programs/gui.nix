@@ -5,6 +5,7 @@
             blender
             audacity
             freecad
+            openscad
             jstest-gtk
         ];
     };
