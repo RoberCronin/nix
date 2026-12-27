@@ -12,6 +12,7 @@
             self.modules.nixos.gaming
             self.modules.nixos.eac
             self.modules.nixos.openssh
+            self.modules.nixos.sunshine
 
             self.modules.nixos.sway
             self.modules.nixos.hyprland
