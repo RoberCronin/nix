@@ -9,7 +9,7 @@
                     Name = config.host + "bluetooth";
                     ControllerMode = "dual";
                     FastConnectable = "true";
-                    Experimental = "true";
+                    Experimental = "false";
                 };
 
                 Policy = {
