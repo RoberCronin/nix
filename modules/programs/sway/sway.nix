@@ -24,7 +24,6 @@
             mpvpaper
             grim
             slurp
-            dunst
             rofi
             networkmanagerapplet
             wofi

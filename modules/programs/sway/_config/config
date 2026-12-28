@@ -63,7 +63,7 @@ bindsym --locked XF86AudioMicMute exec pactl set-source-mute \@DEFAULT_SOURCE@ t
 bindsym --locked XF86MonBrightnessDown exec brightnessctl set 5%-
 bindsym --locked XF86MonBrightnessUp exec brightnessctl set 5%+
 
-bindsym Print exec grim -g "$(slurp)" - | wl-copy && wl-paste > ~/Pictures/captures/$(date +%F_%T).png | dunstify "Screenshot of the region taken" -t 1000 # screenshot of a region 
+bindsym Print exec grim -g "$(slurp)" - | wl-copy && wl-paste > ~/Pictures/captures/$(date +%F_%T).png && notify-send "Screenshot of the region taken" -t 1000 # screenshot of a region 
 
 include /etc/sway/config.d/*
 include ~/.config/sway_monitors

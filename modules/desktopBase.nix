@@ -13,7 +13,6 @@
             betterControl
             browser
             desktopApps
-            dunst
             kdeconnect
             rofi
             thunar
@@ -27,9 +26,10 @@
         imports = with self.modules.homeManager; [
             alacritty
             betterControl
+            bluetooth
             browser
-            dunst
             rofi
+            swaync
             thunar
             vscode
             wofi

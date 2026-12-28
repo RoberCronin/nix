@@ -32,4 +32,8 @@
             options iwlmvm power_scheme=1
         '';
     };
+
+    flake.modules.homeManager.bluetooth = {
+        dconf.settings."org/blueman/general".notification-daemon = true;
+    };
 }
