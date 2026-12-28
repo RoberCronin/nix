@@ -27,6 +27,7 @@
             # Editors
             arduino-ide
             zed-editor
+            antigravity
         ];
     };
 }
