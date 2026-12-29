@@ -9,6 +9,7 @@
             gnumake
             tree-sitter
             cmake
+            leetgo
 
             # Compiling/Languages
             typst
