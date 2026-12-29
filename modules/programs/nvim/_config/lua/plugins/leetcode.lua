@@ -8,6 +8,7 @@ return {
         "MunifTanjim/nui.nvim",
         "nvim-telescope/telescope.nvim",
         "nvim-tree/nvim-web-devicons",
+        "3rd/image.nvim",
     },
     opts = {
         plugins = {
@@ -16,5 +17,6 @@ return {
         picker = {
             provider = "telescope",
         },
+        image_support = true,
     },
 }

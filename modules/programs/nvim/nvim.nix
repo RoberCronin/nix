@@ -8,6 +8,7 @@
         environment.systemPackages = with pkgs; [
             neovim
             wl-clipboard
+            ueberzugpp
             opencode # ACP provider for Agentic.nvim
             unstable.antigravity-cli
             unstable.codex
@@ -47,6 +48,9 @@
             };
             "opencode/opencode.json" = {
                 source = config.lib.meta.mkMutableSymlink ./_configOther/opencode.json;
+            };
+            "ueberzugpp/config.json" = {
+                source = config.lib.meta.mkMutableSymlink ./_configOther/ueberzugpp.json;
             };
         };
     };
